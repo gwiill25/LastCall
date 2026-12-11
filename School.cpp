@@ -18,7 +18,6 @@ void School::enter(Game& game)
 {
     Player& player = game.getPlayer();
     showDescription();
-    // Событие 1. Встреча с Дэниелом.
     if (!isCompleted(0))
     {
         cout << "\nВы идёте по школьному коридору. Большинство учеников уже разошлись по домам.\n";
@@ -41,7 +40,6 @@ void School::enter(Game& game)
         markCompleted(0);
     }
 
-    // Событие 2. Встреча с Майклом.
     if (!isCompleted(1))
     {
         cout << "\nПродолжая осматривать школу, вы замечаете открытый кабинет.\n";
@@ -65,7 +63,6 @@ void School::enter(Game& game)
         markCompleted(1);
     }
 
-    // Событие 3. Школьный архив и улика №1.
     if (!isCompleted(2))
     {
         cout << "\nВ конце коридора вы замечаете дверь школьного архива. Она заперта.\n";
@@ -122,7 +119,6 @@ void School::enter(Game& game)
         markCompleted(2);
     }
 
-    // Событие 4. Полезные предметы.
     if (!isCompleted(3))
     {
         cout << "\nВ соседнем кабинете вы находите небольшой стол. На нём лежат фонарик и аптечка.\n";
@@ -162,7 +158,6 @@ void School::enter(Game& game)
         markCompleted(3);
     }
 
-    // Событие 5. Первая встреча со Звонарём.
     if (!isCompleted(4))
     {
         cout << "\nВы направляетесь к выходу. Внезапно свет в коридоре начинает мигать.\n";
@@ -198,7 +193,6 @@ void School::enter(Game& game)
         }
     }
 
-    // Событие 6. Эмили сообщает о находке в парке.
     if (!isCompleted(5))
     {
         showImage("images/devochka.JPG");
