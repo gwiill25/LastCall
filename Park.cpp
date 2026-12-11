@@ -21,7 +21,6 @@ void Park::enter(Game& game)
     showDescription();
     showImage("images/park.JPG");
 
-    // Событие 1. Встреча с Кэтрин
     if (!isCompleted(0))
     {
         cout << "\nВы проходите мимо старой карусели.\n";
@@ -66,7 +65,6 @@ void Park::enter(Game& game)
         markCompleted(0);
     }
 
-    // Событие 2. Комната охраны
     if (!isCompleted(1))
     {
         cout << "\nПродолжая исследование парка, вы замечаете небольшое здание.\n";
@@ -117,7 +115,6 @@ void Park::enter(Game& game)
         }
     }
 
-    // Событие 3. Нападение на Эмили
     if (!isCompleted(2))
     {
         cout << "\nСо стороны старой карусели раздаётся громкий крик.\n";
@@ -147,7 +144,6 @@ void Park::enter(Game& game)
 
             game.getNPC(1).changeTrust(1);
 
-            // Диалог появляется только после спасения
             game.getNPC(1).interact(player);
         }
         else if (c == 1)
@@ -204,7 +200,6 @@ void Park::enter(Game& game)
         }
     }
 
-    // Событие 4. Старый колокольчик
     if (!isCompleted(3))
     {
         cout << "\nОсматривая территорию парка, вы замечаете металлический предмет в траве.\n";
@@ -260,7 +255,6 @@ void Park::enter(Game& game)
         }
     }
 
-    // Событие 5. Вечерняя встреча
     if (!isCompleted(4))
     {
         cout << "\nПостепенно начинает темнеть.\n";
@@ -299,7 +293,6 @@ void Park::enter(Game& game)
         markCompleted(4);
     }
 
-    // Событие 6. Просьба Кэтрин
     if (!isCompleted(5))
     {
         cout << "\nПеред уходом из парка Кэтрин догоняет вас.\n";
